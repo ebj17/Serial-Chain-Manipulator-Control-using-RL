@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Training artifacts
+logs/
+checkpoints/
+*.zip
+
+# VS Code
+.vscode/
+
+# Conda
+*.conda
