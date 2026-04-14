@@ -4,7 +4,7 @@ A custom Gym environment for a 7-DOF Kuka iiwa robotic arm trained using PPO (Pr
 
 Inspired by [IvLabs/Manipulator-Control-using-RL](https://github.com/IvLabs/Manipulator-Control-using-RL).
 
-## Demo
+## Demo of Training Process
 
 ![Learning Progress](learning_progress.gif)
 
